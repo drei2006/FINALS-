@@ -32,9 +32,9 @@ I love to spend every lifetime with you.`,
     { src: "photos/theresa2.jpg", caption: "My no.1 supporter" },
     { src: "photos/theresa3.jpg", caption: "Cinema Date" },
     { src: "photos/theresa4.jpeg", caption: "Model yan silaaaa" },
-    { src: "photos/theresa5.jpg", caption: "My favourite memory" },
-    { src: "photos/theresa6.jpg", caption: "A moment to remember" },
-    { src: "photos/theresa7.jpg", caption: "Always better together" },
+    { src: "photos/theresa5.JPG", caption: "My favourite memory" },
+    { src: "photos/theresa6.JPG", caption: "A moment to remember" },
+    { src: "photos/theresa7.JPG", caption: "Always better together" },
     { src: "photos/theresa_run.jpg", caption: "Our running era" }
   ]
 };
